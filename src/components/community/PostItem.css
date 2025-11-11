@@ -1,0 +1,53 @@
+.post-item-card {
+  padding: 1.5rem;
+}
+
+.post-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.post-item-title {
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.post-item-title a {
+  color: #212529;
+  text-decoration: none;
+}
+
+.post-item-title a:hover {
+  color: var(--primary-color);
+}
+
+.post-item-category {
+  background-color: #e9ecef;
+  color: #495057;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.post-item-meta {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-bottom: 1rem;
+}
+
+.post-item-meta span {
+  margin-right: 0.5rem;
+}
+
+.post-item-stats {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.post-item-stats span {
+  margin-right: 0.75rem;
+}

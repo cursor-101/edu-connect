@@ -1,0 +1,39 @@
+.home-page {
+  text-align: center;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1500x500?text=Learning+Platform') no-repeat center center/cover;
+  color: white;
+  padding: 8rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.featured-courses-section,
+.recent-posts-section {
+  padding: 4rem 0;
+}
+
+.featured-courses-section h2,
+.recent-posts-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.section-footer {
+  margin-top: 2rem;
+}

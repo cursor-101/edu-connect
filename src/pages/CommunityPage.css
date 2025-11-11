@@ -1,0 +1,14 @@
+.community-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.community-header h1 {
+  margin: 0;
+}
+
+.community-header .btn {
+  margin-left: 1rem; /* Add some space to the left of the button */
+}

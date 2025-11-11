@@ -1,0 +1,23 @@
+.quiz-list-container {
+  margin-top: 2rem;
+}
+
+.quiz-list {
+  list-style: none;
+  padding: 0;
+}
+
+.quiz-list-item {
+  margin-bottom: 1rem;
+}
+
+.quiz-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quiz-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}

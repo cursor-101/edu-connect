@@ -1,0 +1,43 @@
+.question-container {
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.question-container h3 {
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.question-options {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.option-item label {
+  display: block;
+  padding: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+}
+
+.option-item label:hover {
+  background-color: #f8f9fa;
+}
+
+.option-item.selected label {
+  background-color: #e7f1ff;
+  border-color: var(--primary-color);
+}
+
+.option-item input[type="radio"] {
+  margin-right: 1rem;
+}

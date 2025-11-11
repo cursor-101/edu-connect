@@ -1,0 +1,45 @@
+.course-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.course-card-img {
+  width: 100%;
+  height: 180px; /* Fixed height for images */
+  object-fit: cover; /* Cover the area, cropping if necessary */
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.course-card-body {
+  padding: 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.course-card-title {
+  font-size: 1.25rem;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.course-card-instructor {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-bottom: 0.75rem;
+}
+
+.course-card-description {
+  font-size: 1rem;
+  color: #495057;
+  flex-grow: 1;
+  margin-bottom: 1rem;
+}
+
+.course-card .btn {
+  width: 100%;
+  margin-top: auto; /* Pushes the button to the bottom */
+}
