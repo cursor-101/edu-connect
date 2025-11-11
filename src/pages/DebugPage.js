@@ -2,7 +2,7 @@ import React from 'react';
 import Button from '../components/common/Button';
 import Card from '../components/common/Card';
 import Input from '../components/common/Input';
-import Spinner from '../components/common/Spinner';
+// import Spinner from '../components/common/Spinner';
 import LoginForm from '../components/auth/LoginForm';
 import RegisterForm from '../components/auth/RegisterForm';
 import CourseList from '../components/course/CourseList';
